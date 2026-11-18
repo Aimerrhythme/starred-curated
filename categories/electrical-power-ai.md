@@ -20,3 +20,6 @@
 | [SanPen/VeraGrid](https://github.com/SanPen/VeraGrid) | 带 GUI 的 Python 电力系统规划仿真软件（原 GridCal）：潮流、短路、动态、随机潮流、CGMES | 2026-11-11 | [笔记](../entries/SanPen-VeraGrid.md) |
 | [davidusb-geek/emhass](https://github.com/davidusb-geek/emhass) | 家庭能量管理：线性规划/MPC 排光伏、储能和可延迟负荷，内置 ML 负荷预测 | 2026-11-11 | [笔记](../entries/davidusb-geek-emhass.md) |
 | [riclolsen/json-scada](https://github.com/riclolsen/json-scada) | 开源 SCADA/协议网关，支持 IEC 61850、IEC 104、DNP3、ICCP，适合变电站通信实训 | 2026-11-11 | [笔记](../entries/riclolsen-json-scada.md) |
+| [OpenSTEF/openstef](https://github.com/OpenSTEF/openstef) | LF Energy 短期能源预测框架：负荷/光伏/风电的特征工程、概率预测与回测流水线 | 2026-11-18 | [笔记](../entries/OpenSTEF-openstef.md) |
+| [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | Python 锂电池电化学建模（SPM/DFN），几行代码仿真充放电实验，可给 SOC/SOH 算法造数据 | 2026-11-18 | [笔记](../entries/pybamm-team-PyBaMM.md) |
+| [evcc-io/evcc](https://github.com/evcc-io/evcc) | 本地运行的充电桩控制与家庭能量管理：按光伏余电、电价、储能调度充电，支持 OCPP/SunSpec/EEBus/Modbus | 2026-11-18 | [笔记](../entries/evcc-io-evcc.md) |

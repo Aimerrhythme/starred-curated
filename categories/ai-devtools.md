@@ -16,3 +16,6 @@
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | LangChain 开箱即用 Agent 框架：子 Agent、文件系统、记忆、Skills | 2026-11-04 | [笔记](../entries/langchain-ai-deepagents.md) |
 | [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent) | LangChain 开源的设计 Agent：按品牌规范出图、幻灯片、图表和短视频，基于 Deep Agents | 2026-11-11 | [笔记](../entries/langchain-ai-design-agent.md) |
 | [aa1143/NamiAgent](https://github.com/aa1143/NamiAgent) | 中文零基础 AI Agent 教程，从 100 行循环逐课加到 MCP、子 Agent、记忆，可本地运行 | 2026-11-11 | [笔记](../entries/aa1143-NamiAgent.md) |
+| [vercel-labs/ui](https://github.com/vercel-labs/ui) | Vercel Labs 的 headless 行为库 UI SDK：焦点、键盘、弹层、ARIA 交给库，组件交给 Agent 写，多框架适配（beta） | 2026-11-18 | [笔记](../entries/vercel-labs-ui.md) |
+| [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 中文命令行 Agent 自动化中台：按规则把定时/外部事件派给 Claude Code、Codex，拿不准时推卡片等人拍板 | 2026-11-18 | [笔记](../entries/KKKKhazix-agent-autoloop.md) |
+| [PapilotAI/papilot](https://github.com/PapilotAI/papilot) | AI LaTeX 编辑器：在 PDF 上批注，由 Agent 改 `.tex`，按排版后的前后对比逐条审核 | 2026-11-18 | [笔记](../entries/PapilotAI-papilot.md) |

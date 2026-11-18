@@ -2,6 +2,12 @@
 
 按日期记录入库、修订和移出。新的日期写在上面。没有新仓库时也留一行，避免和漏更新混在一起。细节放在对应条目，不在这里展开。
 
+## 2026-11-18
+
+- 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
+  - AI 与开发工具（3）：`vercel-labs/ui`（Agent 向 headless 行为库，近期 Star 激增）、`KKKKhazix/agent-autoloop`（中文 CLI Agent 自动化中台，近期 Star 激增）、`PapilotAI/papilot`（PDF 上审改的 AI LaTeX 编辑器，近期新项目）。
+  - 电气电力与智能（3）：`OpenSTEF/openstef`（短期能源预测 ML 流水线，长期维护）、`pybamm-team/PyBaMM`（锂电池电化学建模，长期维护）、`evcc-io/evcc`（光伏余电充电与家庭能量管理，长期维护）。
+
 ## 2026-11-11
 
 - 每周策展，新增 5 个仓库，均已在 GitHub 上 Star：
