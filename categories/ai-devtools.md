@@ -19,3 +19,6 @@
 | [vercel-labs/ui](https://github.com/vercel-labs/ui) | Vercel Labs 的 headless 行为库 UI SDK：焦点、键盘、弹层、ARIA 交给库，组件交给 Agent 写，多框架适配（beta） | 2026-11-18 | [笔记](../entries/vercel-labs-ui.md) |
 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 中文命令行 Agent 自动化中台：按规则把定时/外部事件派给 Claude Code、Codex，拿不准时推卡片等人拍板 | 2026-11-18 | [笔记](../entries/KKKKhazix-agent-autoloop.md) |
 | [PapilotAI/papilot](https://github.com/PapilotAI/papilot) | AI LaTeX 编辑器：在 PDF 上批注，由 Agent 改 `.tex`，按排版后的前后对比逐条审核 | 2026-11-18 | [笔记](../entries/PapilotAI-papilot.md) |
+| [shanselman/gputaskman](https://github.com/shanselman/gputaskman) | 终端 GPU 任务管理器：按进程看显存/引擎占用，并估算本地大模型权重、KV cache 的显存构成 | 2026-11-25 | [笔记](../entries/shanselman-gputaskman.md) |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Jane Street 内部导出的 Agent Skill，目前为苏格拉底式私人导师 `socratic-tutor` | 2026-11-25 | [笔记](../entries/janestreet-agent_skills.md) |
+| [huggingface/pybot](https://github.com/huggingface/pybot) | 千余 Agent 只用规则写出的纯 Python 聊天机器人，零依赖可跑，对比规则系统与小模型 | 2026-11-25 | [笔记](../entries/huggingface-pybot.md) |

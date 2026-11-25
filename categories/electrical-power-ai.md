@@ -23,3 +23,6 @@
 | [OpenSTEF/openstef](https://github.com/OpenSTEF/openstef) | LF Energy 短期能源预测框架：负荷/光伏/风电的特征工程、概率预测与回测流水线 | 2026-11-18 | [笔记](../entries/OpenSTEF-openstef.md) |
 | [pybamm-team/PyBaMM](https://github.com/pybamm-team/PyBaMM) | Python 锂电池电化学建模（SPM/DFN），几行代码仿真充放电实验，可给 SOC/SOH 算法造数据 | 2026-11-18 | [笔记](../entries/pybamm-team-PyBaMM.md) |
 | [evcc-io/evcc](https://github.com/evcc-io/evcc) | 本地运行的充电桩控制与家庭能量管理：按光伏余电、电价、储能调度充电，支持 OCPP/SunSpec/EEBus/Modbus | 2026-11-18 | [笔记](../entries/evcc-io-evcc.md) |
+| [PyPSA/atlite](https://github.com/PyPSA/atlite) | 把 ERA5 等气象数据转换成风电/光伏出力、容量因子、水电来水等区域时间序列 | 2026-11-25 | [笔记](../entries/PyPSA-atlite.md) |
+| [OpenEMS/openems](https://github.com/OpenEMS/openems) | 工业级开源能量管理系统：Edge 现场控制 + UI + Backend，围绕储能、光伏、充电桩、热泵 | 2026-11-25 | [笔记](../entries/OpenEMS-openems.md) |
+| [gridstatus/gridstatus](https://github.com/gridstatus/gridstatus) | 从北美各 ISO 及 EIA/EPA 抓取负荷、燃料结构、节点电价等电力市场数据，返回 pandas | 2026-11-25 | [笔记](../entries/gridstatus-gridstatus.md) |

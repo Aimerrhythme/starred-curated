@@ -2,6 +2,12 @@
 
 按日期记录入库、修订和移出。新的日期写在上面。没有新仓库时也留一行，避免和漏更新混在一起。细节放在对应条目，不在这里展开。
 
+## 2026-11-25
+
+- 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
+  - AI 与开发工具（3）：`shanselman/gputaskman`（本地 GPU 显存按进程/模型拆解，近期 Star 激增）、`janestreet/agent_skills`（苏格拉底式导师 Skill，近期 Star 激增）、`huggingface/pybot`（Agent 集群写出的纯规则聊天机器人，近期 Star 上涨）。
+  - 电气电力与智能（3）：`PyPSA/atlite`（气象数据转风光出力，长期维护）、`OpenEMS/openems`（开源储能能量管理系统，长期维护）、`gridstatus/gridstatus`（北美电力市场数据抓取，长期维护）。
+
 ## 2026-11-18
 
 - 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
