@@ -2,6 +2,12 @@
 
 按日期记录入库、修订和移出。新的日期写在上面。没有新仓库时也留一行，避免和漏更新混在一起。细节放在对应条目，不在这里展开。
 
+## 2026-12-02
+
+- 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
+  - AI 与开发工具（3）：`EL4CTEO/fast-anything`（剖析热点、只把慢函数交给 Agent 移植成 Rust 并回放验证，近期 Star 激增）、`opensetlabs/openset-llm`（纯 CPU 8 GB 内存跑 27B 模型，近期 Star 激增）、`TIGER-AI-Lab/WebsiteBench`（Agent 逆向重建网站的评测基准，近期新项目）。
+  - 电气电力与智能（3）：`CURENT/andes`（电力系统暂态稳定与特征值分析，长期维护）、`oemof/oemof-solph`（多能流能源系统 LP/MILP 优化，长期维护）、`Fraunhofer-FIT-DIEN/iec104-python`（IEC 104 主站/子站仿真，长期维护）。
+
 ## 2026-11-25
 
 - 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：

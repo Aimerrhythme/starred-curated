@@ -22,3 +22,6 @@
 | [shanselman/gputaskman](https://github.com/shanselman/gputaskman) | 终端 GPU 任务管理器：按进程看显存/引擎占用，并估算本地大模型权重、KV cache 的显存构成 | 2026-11-25 | [笔记](../entries/shanselman-gputaskman.md) |
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | Jane Street 内部导出的 Agent Skill，目前为苏格拉底式私人导师 `socratic-tutor` | 2026-11-25 | [笔记](../entries/janestreet-agent_skills.md) |
 | [huggingface/pybot](https://github.com/huggingface/pybot) | 千余 Agent 只用规则写出的纯 Python 聊天机器人，零依赖可跑，对比规则系统与小模型 | 2026-11-25 | [笔记](../entries/huggingface-pybot.md) |
+| [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | 剖析出最慢的函数，让编程 Agent 只把这部分移植成 Rust，并用真实调用回放证明结果一致后再切换 | 2026-12-02 | [笔记](../entries/EL4CTEO-fast-anything.md) |
+| [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) | 纯 CPU、8 GB 内存跑 27B 三值量化模型的推理引擎，OpenAI 兼容接口 | 2026-12-02 | [笔记](../entries/opensetlabs-openset-llm.md) |
+| [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | Agent 评测基准：浏览真实网站后逆向重建全栈版本，70 个网站、4.6 万隐藏用例 | 2026-12-02 | [笔记](../entries/TIGER-AI-Lab-WebsiteBench.md) |

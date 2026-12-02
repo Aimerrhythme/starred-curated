@@ -26,3 +26,6 @@
 | [PyPSA/atlite](https://github.com/PyPSA/atlite) | 把 ERA5 等气象数据转换成风电/光伏出力、容量因子、水电来水等区域时间序列 | 2026-11-25 | [笔记](../entries/PyPSA-atlite.md) |
 | [OpenEMS/openems](https://github.com/OpenEMS/openems) | 工业级开源能量管理系统：Edge 现场控制 + UI + Backend，围绕储能、光伏、充电桩、热泵 | 2026-11-25 | [笔记](../entries/OpenEMS-openems.md) |
 | [gridstatus/gridstatus](https://github.com/gridstatus/gridstatus) | 从北美各 ISO 及 EIA/EPA 抓取负荷、燃料结构、节点电价等电力市场数据，返回 pandas | 2026-11-25 | [笔记](../entries/gridstatus-gridstatus.md) |
+| [CURENT/andes](https://github.com/CURENT/andes) | Python 电力系统动态仿真：潮流、暂态稳定时域仿真、特征值分析，符号建模，读 PSS/E 算例 | 2026-12-02 | [笔记](../entries/CURENT-andes.md) |
+| [oemof/oemof-solph](https://github.com/oemof/oemof-solph) | 能源系统 LP/MILP 模型生成器：电热气储多能流的调度与容量规划 | 2026-12-02 | [笔记](../entries/oemof-oemof-solph.md) |
+| [Fraunhofer-FIT-DIEN/iec104-python](https://github.com/Fraunhofer-FIT-DIEN/iec104-python) | Python 模拟 IEC 60870-5-104 主站与 RTU 子站，适合远动规约实训 | 2026-12-02 | [笔记](../entries/Fraunhofer-FIT-DIEN-iec104-python.md) |
