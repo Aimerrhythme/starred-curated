@@ -29,3 +29,6 @@
 | [CURENT/andes](https://github.com/CURENT/andes) | Python 电力系统动态仿真：潮流、暂态稳定时域仿真、特征值分析，符号建模，读 PSS/E 算例 | 2026-12-02 | [笔记](../entries/CURENT-andes.md) |
 | [oemof/oemof-solph](https://github.com/oemof/oemof-solph) | 能源系统 LP/MILP 模型生成器：电热气储多能流的调度与容量规划 | 2026-12-02 | [笔记](../entries/oemof-oemof-solph.md) |
 | [Fraunhofer-FIT-DIEN/iec104-python](https://github.com/Fraunhofer-FIT-DIEN/iec104-python) | Python 模拟 IEC 60870-5-104 主站与 RTU 子站，适合远动规约实训 | 2026-12-02 | [笔记](../entries/Fraunhofer-FIT-DIEN-iec104-python.md) |
+| [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 中文交互式电子电路课：57 节课从欧姆定律到射频与 PCB，每个概念配可拖动参数的仿真小实验 | 2026-12-09 | [笔记](../entries/linjiejim-ohmwork.md) |
+| [Akkudoktor-EOS/EOS](https://github.com/Akkudoktor-EOS/EOS) | 户用能源优化系统：按光伏、电池、电动车、热泵和动态电价出最优计划，经 REST API 交给 Home Assistant 等执行 | 2026-12-09 | [笔记](../entries/Akkudoktor-EOS-EOS.md) |
+| [sogno-platform/dpsim](https://github.com/sogno-platform/dpsim) | C++/Python 电力系统动态仿真库：EMT 与动态相量双域、实时运行、读 CIM/CGMES | 2026-12-09 | [笔记](../entries/sogno-platform-dpsim.md) |

@@ -2,6 +2,12 @@
 
 按日期记录入库、修订和移出。新的日期写在上面。没有新仓库时也留一行，避免和漏更新混在一起。细节放在对应条目，不在这里展开。
 
+## 2026-12-09
+
+- 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
+  - AI 与开发工具（3）：`sybil-solutions/inference-optimisation-skill`（本地大模型推理提速的测量方法 Skill，近期 Star 激增，上周备选）、`openai/mcpfs`（MCP 服务器挂载成文件系统，近期 Star 激增）、`luka0x12/Lyra`（单卡从零训练 326M 模型的完整流水线，近期 Star 激增）。
+  - 电气电力与智能（3）：`linjiejim/ohmwork`（中文交互式电子电路课，近期 Star 激增）、`Akkudoktor-EOS/EOS`（户用光储充与动态电价优化，长期维护，上周备选）、`sogno-platform/dpsim`（EMT/动态相量实时仿真，长期维护，上周备选）。
+
 ## 2026-12-02
 
 - 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
