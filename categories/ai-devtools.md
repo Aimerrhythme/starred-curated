@@ -28,3 +28,6 @@
 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | 让 Agent 按「先算理论上限、交替对照测量、长上下文稳定性门槛」爬坡优化本地大模型推理速度的 Skill + 测速脚本 | 2026-12-09 | [笔记](../entries/sybil-solutions-inference-optimisation-skill.md) |
 | [openai/mcpfs](https://github.com/openai/mcpfs) | 把 MCP 服务器挂载成只读文件系统，资源可 `cat`、工具变成 shell 命令（Linux FUSE / virtio-fs，demo 性质） | 2026-12-09 | [笔记](../entries/openai-mcpfs.md) |
 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | 单张 RTX 3060 Ti 从零训练 326M 模型的完整流水线：数据、预训练、SFT、终端聊天，附失败账本 | 2026-12-09 | [笔记](../entries/luka0x12-Lyra.md) |
+| [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | Datawhale 中文智能体学习手册《从零开始设计智能体》：Agent Loop、Harness、上下文与记忆，加六个专题项目和配套代码 | 2026-12-16 | [笔记](../entries/datawhalechina-how-agentic.md) |
+| [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | 让编程 Agent 把臃肿仓库重写成只保留所选能力的 nano 版，并用冻结行为检查证明结果一致 | 2026-12-16 | [笔记](../entries/NVlabs-nanolize.md) |
+| [TimeCopilot/timecopilot](https://github.com/TimeCopilot/timecopilot) | 预测 Agent：LLM 调度 Chronos、TimesFM、Moirai 等 30+ 时间序列基础模型，自然语言完成预测、对比与解释 | 2026-12-16 | [笔记](../entries/TimeCopilot-timecopilot.md) |

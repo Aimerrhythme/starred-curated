@@ -2,6 +2,12 @@
 
 按日期记录入库、修订和移出。新的日期写在上面。没有新仓库时也留一行，避免和漏更新混在一起。细节放在对应条目，不在这里展开。
 
+## 2026-12-16
+
+- 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
+  - AI 与开发工具（3）：`datawhalechina/how-agentic`（中文智能体学习手册，近期 Star 激增）、`NVlabs/nanolize`（Agent 把仓库重写成 nano 版并验证行为一致，近期 Star 激增）、`TimeCopilot/timecopilot`（LLM + 时间序列基础模型的预测 Agent，持续好评，上周备选）。
+  - 电气电力与智能（3）：`zae-bayern/elpv-dataset`（光伏 EL 图像缺陷数据集，长期维护）、`powsybl/pypowsybl`（PowSyBl 电力系统框架的 Python 接口，长期维护，替代上周备选 `powsybl/powsybl-core`）、`GridProtectionAlliance/openPDC`（开源 PMU 相量数据集中器，长期维护，上周备选）。
+
 ## 2026-12-09
 
 - 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：

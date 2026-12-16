@@ -32,3 +32,6 @@
 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | 中文交互式电子电路课：57 节课从欧姆定律到射频与 PCB，每个概念配可拖动参数的仿真小实验 | 2026-12-09 | [笔记](../entries/linjiejim-ohmwork.md) |
 | [Akkudoktor-EOS/EOS](https://github.com/Akkudoktor-EOS/EOS) | 户用能源优化系统：按光伏、电池、电动车、热泵和动态电价出最优计划，经 REST API 交给 Home Assistant 等执行 | 2026-12-09 | [笔记](../entries/Akkudoktor-EOS-EOS.md) |
 | [sogno-platform/dpsim](https://github.com/sogno-platform/dpsim) | C++/Python 电力系统动态仿真库：EMT 与动态相量双域、实时运行、读 CIM/CGMES | 2026-12-09 | [笔记](../entries/sogno-platform-dpsim.md) |
+| [zae-bayern/elpv-dataset](https://github.com/zae-bayern/elpv-dataset) | 光伏电池片电致发光（EL）图像缺陷数据集：2,624 张带缺陷概率标注，`pip` 一行加载，适合 CNN 毕设 | 2026-12-16 | [笔记](../entries/zae-bayern-elpv-dataset.md) |
+| [powsybl/pypowsybl](https://github.com/powsybl/pypowsybl) | LF Energy PowSyBl 框架的 Python 接口：潮流、N-1 安全分析、短路，读写 CGMES/UCTE/MATPOWER，结果为 DataFrame | 2026-12-16 | [笔记](../entries/powsybl-pypowsybl.md) |
+| [GridProtectionAlliance/openPDC](https://github.com/GridProtectionAlliance/openPDC) | 开源相量数据集中器：按 GPS 时标对齐多路 PMU 同步相量（C37.118 等），自带历史库，讲 WAMS 可装来演示 | 2026-12-16 | [笔记](../entries/GridProtectionAlliance-openPDC.md) |
