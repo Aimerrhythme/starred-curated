@@ -30,6 +30,10 @@
 | 电气电力与智能 | 电力、能源、物联网，以及与机器学习结合的项目 | 29 | [categories/electrical-power-ai.md](categories/electrical-power-ai.md) |
 | 其他 | 不归入以上两类、但仍值得留下的开源 | 1 | [categories/other.md](categories/other.md) |
 
+## 全部星标分类
+
+除每周策展外，[全部星标分类索引](all-stars/README.md) 收录了账号上的全部星标仓库（截至 2026-12-22 共 436 个），分为 HelloGitHub 推荐项目、高校课程资料整合，以及电气、AI / Agent 等其他主题分类，没有遗漏。该目录与每周策展相互独立。
+
 ## 声明
 
 本仓库是**教辅和学习笔记**，记录个人阅读与试用时的理解。
