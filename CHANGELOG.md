@@ -2,6 +2,12 @@
 
 按日期记录入库、修订和移出。新的日期写在上面。没有新仓库时也留一行，避免和漏更新混在一起。细节放在对应条目，不在这里展开。
 
+## 2026-12-23
+
+- 每周策展，新增 6 个仓库。因本机 gh CLI 凭据失效且浏览器未登录 GitHub，本轮暂未代为点亮 Star，待登录后补 Star：
+  - AI 与开发工具（3）：`wrong-nebula/sculta`（纯 Rust 轻量无头 3D 建模引擎，面向 AI Agent 替代无头 Blender，近期 Star 激增）、`doorlessai/explainer-video`（编程 Agent 视频制作 Skill，132 套 Three.js / Canvas 模板零费用渲染 1080p 科普动画，近期 Star 激增）、`google-deepmind/formal-papers`（DeepMind 开源 Lean 4 论文形式化集合与共享定理库 PaperLib，上周备选）。
+  - 电气电力与智能（3）：`nilres/OpenECraft`（Rust 开源电气 CAE 编辑器：原理图、报表与 3D 控制柜布局，支持桌面与浏览器 WASM）、`citylearn-project/CityLearn`（LF Energy 开源建筑与微电网能源协调/需求响应 Gymnasium 强化学习环境，长期维护）、`pymodbus-dev/pymodbus`（Python 全功能 Modbus 同步/异步协议栈，支持电表与 PLC 采集及模拟，长期维护）。
+
 ## 2026-12-22
 
 - 新增 [全部星标分类](all-stars/README.md)：把账号上的全部 436 个星标仓库分类存档，未分类 0 个。分类为 HelloGitHub 推荐项目（264）、高校课程资料整合（87）、电气工程、电力能源与工业自动化（32）、AI / 大模型与 Agent（22）、机器学习、数学与编程书籍教程（11）、其他实用工具与资源（7）、图像处理与计算机视觉学习（6）、学术写作、论文与文档工具（5）、AI 图像 / 视频 / 语音与二次元（2）。另附机器可读索引 `all-stars/stars-catalog.json`。每周策展的 `categories/`、`entries/` 未改动，没有取消任何星标。

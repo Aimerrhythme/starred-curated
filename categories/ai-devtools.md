@@ -31,3 +31,6 @@
 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | Datawhale 中文智能体学习手册《从零开始设计智能体》：Agent Loop、Harness、上下文与记忆，加六个专题项目和配套代码 | 2026-12-16 | [笔记](../entries/datawhalechina-how-agentic.md) |
 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | 让编程 Agent 把臃肿仓库重写成只保留所选能力的 nano 版，并用冻结行为检查证明结果一致 | 2026-12-16 | [笔记](../entries/NVlabs-nanolize.md) |
 | [TimeCopilot/timecopilot](https://github.com/TimeCopilot/timecopilot) | 预测 Agent：LLM 调度 Chronos、TimesFM、Moirai 等 30+ 时间序列基础模型，自然语言完成预测、对比与解释 | 2026-12-16 | [笔记](../entries/TimeCopilot-timecopilot.md) |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 纯 Rust 轻量无头 3D 建模引擎（CLI / WASM / MCP），面向 AI Agent 替代无头 Blender | 2026-12-23 | [笔记](../entries/wrong-nebula-sculta.md) |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 编程 Agent 视频制作 Skill，132 套 Three.js / Canvas 模板零费用渲染 1080p 科普动画 | 2026-12-23 | [笔记](../entries/doorlessai-explainer-video.md) |
+| [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | DeepMind 开源 Lean 4 论文形式化集合与共享定理库 PaperLib | 2026-12-23 | [笔记](../entries/google-deepmind-formal-papers.md) |

@@ -35,3 +35,6 @@
 | [zae-bayern/elpv-dataset](https://github.com/zae-bayern/elpv-dataset) | 光伏电池片电致发光（EL）图像缺陷数据集：2,624 张带缺陷概率标注，`pip` 一行加载，适合 CNN 毕设 | 2026-12-16 | [笔记](../entries/zae-bayern-elpv-dataset.md) |
 | [powsybl/pypowsybl](https://github.com/powsybl/pypowsybl) | LF Energy PowSyBl 框架的 Python 接口：潮流、N-1 安全分析、短路，读写 CGMES/UCTE/MATPOWER，结果为 DataFrame | 2026-12-16 | [笔记](../entries/powsybl-pypowsybl.md) |
 | [GridProtectionAlliance/openPDC](https://github.com/GridProtectionAlliance/openPDC) | 开源相量数据集中器：按 GPS 时标对齐多路 PMU 同步相量（C37.118 等），自带历史库，讲 WAMS 可装来演示 | 2026-12-16 | [笔记](../entries/GridProtectionAlliance-openPDC.md) |
+| [nilres/OpenECraft](https://github.com/nilres/OpenECraft) | Rust 开源电气 CAE 编辑器：原理图、报表与 3D 控制柜布局，支持桌面与浏览器 WASM | 2026-12-23 | [笔记](../entries/nilres-OpenECraft.md) |
+| [citylearn-project/CityLearn](https://github.com/citylearn-project/CityLearn) | LF Energy 开源建筑与微电网能源协调/需求响应 Gymnasium 强化学习环境 | 2026-12-23 | [笔记](../entries/citylearn-project-CityLearn.md) |
+| [pymodbus-dev/pymodbus](https://github.com/pymodbus-dev/pymodbus) | Python 全功能 Modbus 同步/异步协议栈（TCP/RTU/ASCII/TLS），支持电表与 PLC 采集及模拟 | 2026-12-23 | [笔记](../entries/pymodbus-dev-pymodbus.md) |
