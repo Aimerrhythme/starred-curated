@@ -2,18 +2,18 @@
 
 出现在 HelloGitHub 月刊（521xueweihan/HelloGitHub 各期）推荐条目中的星标仓库，含 HelloGitHub 月刊本身；同时也是高校课程资料的 7 个归入「高校课程资料整合」。
 
-共 **264** 个星标仓库。更新日期：2026-12-22。返回 [全部星标分类索引](README.md)。
+共 **270** 个星标仓库。更新日期：2026-12-30。返回 [全部星标分类索引](README.md)。
 
 按主题分为以下小节，方便浏览；它们都属于 HelloGitHub 推荐项目这一类。
 
 | 小节 | 数量 |
 | --- | ---: |
-| AI 与大模型 / Agent | 43 |
+| AI 与大模型 / Agent | 45 |
 | 编程学习与技术教程 | 49 |
 | 书籍、数学与学术写作 | 22 |
 | 开发工具与编程效率 | 37 |
-| 桌面、系统与效率软件 | 40 |
-| 媒体、图像、阅读与生活应用 | 54 |
+| 桌面、系统与效率软件 | 42 |
+| 媒体、图像、阅读与生活应用 | 56 |
 | 硬件、嵌入式、物联网与电气 | 14 |
 | 英语学习与语言工具 | 5 |
 
@@ -27,6 +27,7 @@
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 一个基于节点流程的 AI 绘图操作界面。 | 152,373 | Python | 2024-01-20 | HelloGitHub 第 92 期 |
 | [openai/whisper](https://github.com/openai/whisper) | OpenAI 开源的多语言识别系统。 | 115,279 | Python | 2025-04-21 | HelloGitHub 第 79 期 |
 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 用 AI 将文档转换为可编辑的 PPT。 | 86,058 | Python | 2026-04-30 | HelloGitHub 第 121 期 |
+| [blader/humanizer](https://github.com/blader/humanizer) | 去除英文文本中 AI 写作痕迹的 Agent Skill | 85,743 | — | 2026-12-28 | HelloGitHub 第 129 期 |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 让 AI 画出有设计感的图。 | 83,411 | HTML | 2026-10-30 | HelloGitHub 第 127 期 |
 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 从零开始动手实现 AI Agent。 | 81,896 | Python | 2026-03-02 | HelloGitHub 第 119 期 |
 | [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | 将截图转化为 HTML 代码的工具。 | 81,884 | Python | 2024-01-20 | HelloGitHub 第 92 期 |
@@ -36,6 +37,7 @@
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 用于学术研究的 Claude Code 技能包。 | 61,411 | Python | 2026-06-29 | HelloGitHub 第 123 期；原生列表：AI Agent与提示词 |
 | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | 开源的 AI 互动课堂平台。 | 48,497 | TypeScript | 2026-07-03 | HelloGitHub 第 123 期；原生列表：AI Agent与提示词 |
 | [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) | 快速上手 Claude Code 的教程。 | 48,086 | Python | 2026-06-16 | HelloGitHub 第 121 期 |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 面向 AI Agent 的轻量无界面 3D 建模引擎（Rust） | 41,891 | Rust | 2026-12-27 | HelloGitHub 第 129 期；[周更策展笔记](../entries/wrong-nebula-sculta.md) |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 把技术书变成智能体技能。 | 40,684 | Python | 2026-08-28 | HelloGitHub 第 125 期；原生列表：AI Agent与提示词 |
 | [RVC-Project/Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | 开箱即用的 AI 变声器。 | 39,735 | Python | 2025-01-08 | HelloGitHub 第 100 期 |
 | [suno-ai/bark](https://github.com/suno-ai/bark) | Text-Prompted 生成音频的模型。 | 39,417 | Jupyter Notebook | 2025-04-23 | HelloGitHub 第 85 期 |
@@ -197,6 +199,7 @@
 | [topjohnwu/Magisk](https://github.com/topjohnwu/Magisk) | Android 获取 Root 权限的工具。 | 64,992 | Kotlin | 2025-04-22 | HelloGitHub 第 80 期 |
 | [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) | 一款用于 Windows 平台的网速监控悬浮窗软件。 | 47,447 | C++ | 2026-12-08 | HelloGitHub 第 26 期 |
 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 支持自动缩放和光标特效的屏幕录制工具。 | 38,689 | TypeScript | 2026-05-28 | HelloGitHub 第 122 期 |
+| [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 基于 Rust 的 Windows 文件管理器，支持双窗格和全盘搜索 | 31,273 | Rust | 2026-12-28 | HelloGitHub 第 129 期 |
 | [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) | 好用有趣的打字记单词的在线网站。 | 24,273 | TypeScript | 2025-07-19 | HelloGitHub 第 59 期 |
 | [moonlight-stream/moonlight-qt](https://github.com/moonlight-stream/moonlight-qt) | 让你可以在几乎任何设备上玩 PC 游戏的工具。 | 20,375 | C++ | 2025-04-22 | HelloGitHub 第 84 期 |
 | [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) | 高度可定制的 Windows 桌面美化工具。 | 19,085 | Rust | 2025-10-07 | HelloGitHub 第 114 期 |
@@ -205,6 +208,7 @@
 | [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) | 给电视换上 Apple TV 风格的桌面。 | 15,173 | Kotlin | 2026-10-30 | HelloGitHub 第 127 期 |
 | [JiaFeiMiao-K-Cat/DiscImageStudio](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio) | 在光盘上刻出图案的工具。 | 12,203 | C# | 2026-12-03 | HelloGitHub 第 128 期 |
 | [bottlesdevs/Bottles](https://github.com/bottlesdevs/Bottles) | 一款可轻松实现 Linux 上运行 Windows 软件的工具。 | 9,167 | Python | 2025-04-22 | HelloGitHub 第 81 期 |
+| [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) | 在 Windows 任务栏显示无线鼠标、键盘、耳机和手柄电量 | 9,016 | C++ | 2026-12-28 | HelloGitHub 第 129 期 |
 | [bartobri/no-more-secrets](https://github.com/bartobri/no-more-secrets) | 在终端中模拟电影里的数据解密效果。 | 7,854 | C | 2025-04-24 | HelloGitHub 第 88 期 |
 | [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor) | 小巧的 Windows 硬件监控工具。 | 7,174 | C# | 2025-12-26 | HelloGitHub 第 117 期；同一上游的另一星标：`Aimerrhythme/LiteMonitor` |
 | [luolangaga/tubatools](https://github.com/luolangaga/tubatools) | Windows 电脑硬件检测工具。 | 7,111 | C# | 2026-08-28 | HelloGitHub 第 125 期；原生列表：效率工具 |
@@ -264,6 +268,7 @@
 | [HabitRPG/habitica](https://github.com/HabitRPG/habitica) | 用玩 RPG 游戏的方式养成好习惯。 | 14,387 | JavaScript | 2025-04-24 | HelloGitHub 第 88 期 |
 | [fogleman/primitive](https://github.com/fogleman/primitive) | 用几何图形生成图像。该项目是用 Go 语言开发的命令行工具，它通过图像处理算法，可将任意图像转换为仅由单一几何图形组成的图像。 | 13,645 | Go | 2025-01-08 | HelloGitHub 第 105 期 |
 | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 用代码生成的像素游戏特效库。 | 13,597 | JavaScript | 2026-12-03 | HelloGitHub 第 128 期 |
+| [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | Android 音乐播放器，支持逐字歌词、均衡器和听歌统计 | 12,217 | Kotlin | 2026-12-28 | HelloGitHub 第 129 期 |
 | [jlevy/og-equity-compensation](https://github.com/jlevy/og-equity-compensation) | 《股权激励开放指南》。 | 11,523 | — | 2025-04-28 | HelloGitHub 第 109 期 |
 | [freemocap/freemocap](https://github.com/freemocap/freemocap) | 免费开源的动作捕捉系统。 | 11,122 | TypeScript | 2026-03-01 | HelloGitHub 第 119 期 |
 | [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) | 网页的 Live2D 看板娘。 | 11,062 | TypeScript | 2025-04-20 | HelloGitHub 第 75 期 |
@@ -291,6 +296,7 @@
 | [Noniv/web-ocean](https://github.com/Noniv/web-ocean) | 浏览器里的实时海面模拟器。 | 1,336 | HTML | 2026-12-03 | HelloGitHub 第 128 期 |
 | [powerlive-io/bili-shadowreplay](https://github.com/powerlive-io/bili-shadowreplay) | B 站直播切片助手。 | 1,179 | Rust | 2025-04-10 | HelloGitHub 第 108 期 |
 | [tianxingleo/ACGTI](https://github.com/tianxingleo/ACGTI) | 二次元版 MBTI 测试网站。 | 1,147 | TypeScript | 2026-04-30 | HelloGitHub 第 121 期 |
+| [132465798a/zx-study](https://github.com/132465798a/zx-study) | 面向小学 1-6 年级的语文、数学、英语桌面学习软件 | 1,018 | TypeScript | 2026-12-28 | HelloGitHub 第 129 期 |
 
 ## 硬件、嵌入式、物联网与电气
 
@@ -321,4 +327,4 @@
 | [thunlp/WantWords](https://github.com/thunlp/WantWords) | 拯救词穷的字典。由清华大学 NLP 实验室开源，可以根据你的意思返回相关词汇，有效解决词穷、话到嘴边说不出来的窘境。 | 7,086 | JavaScript | 2025-04-20 | HelloGitHub 第 74 期 |
 | [Ceelog/DictionaryByGPT4](https://github.com/Ceelog/DictionaryByGPT4) | 用 GPT-4 生成的英语单词书。 | 6,460 | HTML | 2025-01-08 | HelloGitHub 第 102 期 |
 
-说明：Stars 为 2026-12-22 从 GitHub API 读取的数值；星标日期按北京时间（UTC+8）计。「备注」中的「同一上游的另一星标」表示原仓库和你的 fork 都被星标，两条都保留、未取消任何星标。
+说明：Stars 从 GitHub API 读取，原有仓库为 2026-12-22 的数值，2026-12-30 新增仓库为当天的数值；星标日期按北京时间（UTC+8）计。「备注」中的「同一上游的另一星标」表示原仓库和你的 fork 都被星标，两条都保留、未取消任何星标。

@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-30",
  "account": "Aimerrhythme",
- "total": 436,
+ "total": 447,
  "categories": [
   {
    "name": "HelloGitHub 推荐项目",
    "file": "hellogithub.md",
-   "count": 264
+   "count": 270
   },
   {
    "name": "高校课程资料整合",
@@ -16,7 +16,7 @@
   {
    "name": "电气工程、电力能源与工业自动化",
    "file": "electrical-power.md",
-   "count": 32
+   "count": 35
   },
   {
    "name": "AI / 大模型与 Agent",
@@ -26,7 +26,7 @@
   {
    "name": "机器学习、数学与编程书籍教程",
    "file": "ml-math-books.md",
-   "count": 11
+   "count": 12
   },
   {
    "name": "图像处理与计算机视觉学习",
@@ -41,7 +41,7 @@
   {
    "name": "AI 图像 / 视频 / 语音与二次元",
    "file": "ai-media-anime.md",
-   "count": 2
+   "count": 3
   },
   {
    "name": "其他实用工具与资源",
@@ -9943,6 +9943,249 @@
    "native_star_lists": [],
    "same_upstream_also_starred": [],
    "weekly_curated_entry": null
+  },
+  {
+   "full_name": "realidkroo/Mochy-Music",
+   "url": "https://github.com/realidkroo/Mochy-Music",
+   "category": "HelloGitHub 推荐项目",
+   "subgroup": "媒体、图像、阅读与生活应用",
+   "school": null,
+   "description_zh": "Android 音乐播放器，支持逐字歌词、均衡器和听歌统计",
+   "github_description": "A modern, cool, sleek music player. made with <3",
+   "language": "Kotlin",
+   "stars": 12217,
+   "archived": false,
+   "starred_at": "2026-12-28T12:40:10Z",
+   "starred_date": "2026-12-28",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [
+    129
+   ],
+   "in_hellogithub": true,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": null
+  },
+  {
+   "full_name": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "category": "HelloGitHub 推荐项目",
+   "subgroup": "AI 与大模型 / Agent",
+   "school": null,
+   "description_zh": "去除英文文本中 AI 写作痕迹的 Agent Skill",
+   "github_description": "Agent skill that removes signs of AI-generated writing from text",
+   "language": null,
+   "stars": 85743,
+   "archived": false,
+   "starred_at": "2026-12-28T01:48:59Z",
+   "starred_date": "2026-12-28",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [
+    129
+   ],
+   "in_hellogithub": true,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": null
+  },
+  {
+   "full_name": "Koimsurai/Arke",
+   "url": "https://github.com/Koimsurai/Arke",
+   "category": "HelloGitHub 推荐项目",
+   "subgroup": "桌面、系统与效率软件",
+   "school": null,
+   "description_zh": "基于 Rust 的 Windows 文件管理器，支持双窗格和全盘搜索",
+   "github_description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "language": "Rust",
+   "stars": 31273,
+   "archived": false,
+   "starred_at": "2026-12-28T01:39:25Z",
+   "starred_date": "2026-12-28",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [
+    129
+   ],
+   "in_hellogithub": true,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": null
+  },
+  {
+   "full_name": "132465798a/zx-study",
+   "url": "https://github.com/132465798a/zx-study",
+   "category": "HelloGitHub 推荐项目",
+   "subgroup": "媒体、图像、阅读与生活应用",
+   "school": null,
+   "description_zh": "面向小学 1-6 年级的语文、数学、英语桌面学习软件",
+   "github_description": "🎓 正贤学习平台｜小学 1-6 年级语文 · 数学 · 英语｜✏️ 离线练习 · 📝 模拟考试 · 📕 错题本 · 📊 学习统计 · 🈶 汉字笔顺 · 🎧 英语听力 · 🖨️ 线下组卷与 PDF 打印｜Electron + Vue 3 + SQLite",
+   "language": "TypeScript",
+   "stars": 1018,
+   "archived": false,
+   "starred_at": "2026-12-28T01:36:48Z",
+   "starred_date": "2026-12-28",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [
+    129
+   ],
+   "in_hellogithub": true,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": null
+  },
+  {
+   "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "category": "HelloGitHub 推荐项目",
+   "subgroup": "桌面、系统与效率软件",
+   "school": null,
+   "description_zh": "在 Windows 任务栏显示无线鼠标、键盘、耳机和手柄电量",
+   "github_description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+   "language": "C++",
+   "stars": 9016,
+   "archived": false,
+   "starred_at": "2026-12-28T01:08:08Z",
+   "starred_date": "2026-12-28",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [
+    129
+   ],
+   "in_hellogithub": true,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": null
+  },
+  {
+   "full_name": "wrong-nebula/sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "category": "HelloGitHub 推荐项目",
+   "subgroup": "AI 与大模型 / Agent",
+   "school": null,
+   "description_zh": "面向 AI Agent 的轻量无界面 3D 建模引擎（Rust）",
+   "github_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "language": "Rust",
+   "stars": 41891,
+   "archived": false,
+   "starred_at": "2026-12-27T13:09:31Z",
+   "starred_date": "2026-12-27",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [
+    129
+   ],
+   "in_hellogithub": true,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": "entries/wrong-nebula-sculta.md"
+  },
+  {
+   "full_name": "pymodbus-dev/pymodbus",
+   "url": "https://github.com/pymodbus-dev/pymodbus",
+   "category": "电气工程、电力能源与工业自动化",
+   "subgroup": null,
+   "school": null,
+   "description_zh": "完整的 Python Modbus 协议实现",
+   "github_description": "A full modbus protocol written in python",
+   "language": "Python",
+   "stars": 2829,
+   "archived": false,
+   "starred_at": "2026-12-27T13:09:37Z",
+   "starred_date": "2026-12-27",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [],
+   "in_hellogithub": false,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": "entries/pymodbus-dev-pymodbus.md"
+  },
+  {
+   "full_name": "citylearn-project/CityLearn",
+   "url": "https://github.com/citylearn-project/CityLearn",
+   "category": "电气工程、电力能源与工业自动化",
+   "subgroup": null,
+   "school": null,
+   "description_zh": "用于建筑和能源社区需求响应的开源 Gymnasium 环境",
+   "github_description": "Open-source Gymnasium environment for energy coordination and demand response in buildings and energy communities, with PV, batteries, electric vehicles, thermostats, and flexible loads. Compare controllers, from simple rules to reinforcement learning, on the same scenarios and KPIs. An LF Energy Sandbox project.",
+   "language": "Python",
+   "stars": 677,
+   "archived": false,
+   "starred_at": "2026-12-27T13:09:36Z",
+   "starred_date": "2026-12-27",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [],
+   "in_hellogithub": false,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": "entries/citylearn-project-CityLearn.md"
+  },
+  {
+   "full_name": "nilres/OpenECraft",
+   "url": "https://github.com/nilres/OpenECraft",
+   "category": "电气工程、电力能源与工业自动化",
+   "subgroup": null,
+   "school": null,
+   "description_zh": "用 Rust 编写的开源电气 CAE 编辑器，支持原理图和 3D 控制柜布局",
+   "github_description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
+   "language": "Rust",
+   "stars": 310,
+   "archived": false,
+   "starred_at": "2026-12-27T13:09:35Z",
+   "starred_date": "2026-12-27",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [],
+   "in_hellogithub": false,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": "entries/nilres-OpenECraft.md"
+  },
+  {
+   "full_name": "google-deepmind/formal-papers",
+   "url": "https://github.com/google-deepmind/formal-papers",
+   "category": "机器学习、数学与编程书籍教程",
+   "subgroup": null,
+   "school": null,
+   "description_zh": "机器可验证的数学与计算机科学 Lean 4 形式化资料合集",
+   "github_description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+   "language": "Lean",
+   "stars": 1734,
+   "archived": false,
+   "starred_at": "2026-12-27T13:09:33Z",
+   "starred_date": "2026-12-27",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [],
+   "in_hellogithub": false,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": "entries/google-deepmind-formal-papers.md"
+  },
+  {
+   "full_name": "doorlessai/explainer-video",
+   "url": "https://github.com/doorlessai/explainer-video",
+   "category": "AI 图像 / 视频 / 语音与二次元",
+   "subgroup": null,
+   "school": null,
+   "description_zh": "用 Three.js 和 Canvas 制作科普视频与动画的编程 Agent Skill",
+   "github_description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "language": "HTML",
+   "stars": 7745,
+   "archived": false,
+   "starred_at": "2026-12-27T13:09:32Z",
+   "starred_date": "2026-12-27",
+   "is_fork": false,
+   "upstream": null,
+   "hellogithub_issues": [],
+   "in_hellogithub": false,
+   "native_star_lists": [],
+   "same_upstream_also_starred": [],
+   "weekly_curated_entry": "entries/doorlessai-explainer-video.md"
   }
  ]
 }
