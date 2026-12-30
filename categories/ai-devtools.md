@@ -34,3 +34,6 @@
 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 纯 Rust 轻量无头 3D 建模引擎（CLI / WASM / MCP），面向 AI Agent 替代无头 Blender | 2026-12-23 | [笔记](../entries/wrong-nebula-sculta.md) |
 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | 编程 Agent 视频制作 Skill，132 套 Three.js / Canvas 模板零费用渲染 1080p 科普动画 | 2026-12-23 | [笔记](../entries/doorlessai-explainer-video.md) |
 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | DeepMind 开源 Lean 4 论文形式化集合与共享定理库 PaperLib | 2026-12-23 | [笔记](../entries/google-deepmind-formal-papers.md) |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 自托管的 AI 新闻雷达，按兴趣收集、筛选和去重信息，生成中英文简报 | 2026-12-30 | [笔记](../entries/Thysrael-Horizon.md) |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 用 AI 编程助手把学习主题做成可交互的浏览器教学游戏 | 2026-12-30 | [笔记](../entries/HKUDS-Game-Anything.md) |
+| [marimo-team/marimo](https://github.com/marimo-team/marimo) | 响应式 Python 笔记本，以纯 Python 文件保存，可交互演示或作为应用分享 | 2026-12-30 | [笔记](../entries/marimo-team-marimo.md) |

@@ -38,3 +38,6 @@
 | [nilres/OpenECraft](https://github.com/nilres/OpenECraft) | Rust 开源电气 CAE 编辑器：原理图、报表与 3D 控制柜布局，支持桌面与浏览器 WASM | 2026-12-23 | [笔记](../entries/nilres-OpenECraft.md) |
 | [citylearn-project/CityLearn](https://github.com/citylearn-project/CityLearn) | LF Energy 开源建筑与微电网能源协调/需求响应 Gymnasium 强化学习环境 | 2026-12-23 | [笔记](../entries/citylearn-project-CityLearn.md) |
 | [pymodbus-dev/pymodbus](https://github.com/pymodbus-dev/pymodbus) | Python 全功能 Modbus 同步/异步协议栈（TCP/RTU/ASCII/TLS），支持电表与 PLC 采集及模拟 | 2026-12-23 | [笔记](../entries/pymodbus-dev-pymodbus.md) |
+| [Open-Power-Electronics/OpenPE](https://github.com/Open-Power-Electronics/OpenPE) | 面向电力电子的开源桌面工作台，集成原理图、PCB、三维装配、仿真与可选 Agent | 2026-12-30 | [笔记](../entries/Open-Power-Electronics-OpenPE.md) |
+| [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | 预训练时间序列预测模型，支持带协变量的单变量、多变量概率预测 | 2026-12-30 | [笔记](../entries/amazon-science-chronos-forecasting.md) |
+| [FreeOpcUa/opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) | Python 的 OPC UA 客户端与服务端库，支持异步和同步接口 | 2026-12-30 | [笔记](../entries/FreeOpcUa-opcua-asyncio.md) |

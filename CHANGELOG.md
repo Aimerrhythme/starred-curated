@@ -4,11 +4,15 @@
 
 ## 2026-12-30
 
+- 每周策展，新增 6 个仓库，均已在 GitHub 上 Star：
+  - AI 与开发工具（3）：`Thysrael/Horizon`（自托管的 AI 新闻雷达，按兴趣收集、筛选和去重信息，生成中英文简报，近期 Star 激增）、`HKUDS/Game-Anything`（用 AI 编程助手把学习主题做成可交互的浏览器教学游戏，近期 Star 激增）、`marimo-team/marimo`（响应式 Python 笔记本，以纯 Python 文件保存，可交互演示或作为应用分享，持续好评）。
+  - 电气电力与智能（3）：`Open-Power-Electronics/OpenPE`（面向电力电子的开源桌面工作台，集成原理图、PCB、三维装配、仿真与可选 Agent，近期 Star 激增）、`amazon-science/chronos-forecasting`（预训练时间序列预测模型，支持带协变量的单变量、多变量概率预测，持续好评）、`FreeOpcUa/opcua-asyncio`（Python 的 OPC UA 客户端与服务端库，支持异步和同步接口，持续好评）。
+- 核对 2026-12-23 收录的 6 个仓库，均已 Star，并将对应条目标记更新为已 Star。
 - [全部星标分类](all-stars/README.md) 补充 11 个此前未分类的星标仓库：HelloGitHub 推荐项目 6 个（均见第 129 期）、电气工程、电力能源与工业自动化 3 个、机器学习、数学与编程书籍教程 1 个、AI 图像 / 视频 / 语音与二次元 1 个。现共 447 个，原有分类未改动，没有取消任何星标。
 
 ## 2026-12-23
 
-- 每周策展，新增 6 个仓库。因本机 gh CLI 凭据失效且浏览器未登录 GitHub，本轮暂未代为点亮 Star，待登录后补 Star：
+- 每周策展，新增 6 个仓库。当时本机 gh CLI 凭据失效且浏览器未登录 GitHub，暂未代为点亮 Star；2026-12-30 已核对，以下 6 个均已 Star：
   - AI 与开发工具（3）：`wrong-nebula/sculta`（纯 Rust 轻量无头 3D 建模引擎，面向 AI Agent 替代无头 Blender，近期 Star 激增）、`doorlessai/explainer-video`（编程 Agent 视频制作 Skill，132 套 Three.js / Canvas 模板零费用渲染 1080p 科普动画，近期 Star 激增）、`google-deepmind/formal-papers`（DeepMind 开源 Lean 4 论文形式化集合与共享定理库 PaperLib，上周备选）。
   - 电气电力与智能（3）：`nilres/OpenECraft`（Rust 开源电气 CAE 编辑器：原理图、报表与 3D 控制柜布局，支持桌面与浏览器 WASM）、`citylearn-project/CityLearn`（LF Energy 开源建筑与微电网能源协调/需求响应 Gymnasium 强化学习环境，长期维护）、`pymodbus-dev/pymodbus`（Python 全功能 Modbus 同步/异步协议栈，支持电表与 PLC 采集及模拟，长期维护）。
 

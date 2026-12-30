@@ -35,4 +35,4 @@ https://github.com/citylearn-project/CityLearn
 
 ## 是否已 Star
 
-否（2026-12-23，本机 gh CLI 凭据已失效且浏览器未登录 GitHub，待登录后补 Star）。
+是（2026-12-30 核对：GET user/starred 返回 204，已 Star）。
